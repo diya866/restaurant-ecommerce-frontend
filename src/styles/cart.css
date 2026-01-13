@@ -1,0 +1,16 @@
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 14px;
+  margin: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.cart-item button {
+  background: #ff6b35;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
